@@ -1,73 +1,120 @@
-<div align="center">☠️ SK UNKNOWN HACKER
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+CYBER+WORLD;SK+UNKNOWN+HACKER;TOOLS+%7C+SCRIPTS+%7C+AUTOMATION;THINK+LIKE+A+HACKER+%F0%9F%92%BB" /><img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:003300&height=180&section=header&text=SKUNKNOWNHACKER&fontSize=40&fontColor=00FF41&animation=fadeIn&fontAlignY=55" />"> ACCESS GRANTED... WELCOME TO MY WORLD_"
+<!-- =============================== -->
+<!--       SK UNKNOWN HACKER          -->
+<!-- =============================== -->
 
-Cyber Security | Tools Developer | Scripting | Automation
-
-""Portfolio" (https://img.shields.io/badge/🌐_MY_PORTFOLIO-00FF41?style=for-the-badge&logoColor=black)" (https://skunknownhackerportfolio.netlify.app)
-""Telegram" (https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white)" (https://t.me/SkUnknownHacker)
-""Instagram" (https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://instagram.com/andyinspector)
-
-</div>---
-
-☠️ ABOUT ME
-
-┌──(SKUNKNOWNHACKER㉿SYSTEM)-[~]
-└─$ whoami
-
-Name       : SK Unknown Hacker
-Role       : Tools & Scripts Developer
-Interests  : Cyber Security & Ethical Hacking
-Focus      : Automation & Programming
-Mission    : Explore | Learn | Create
-Status     : Always Learning...
-
-- 💻 Interested in Cyber Security & Ethical Hacking.
-- ⚡ Developing useful tools and automation scripts.
-- 🐍 Exploring Python and scripting.
-- 🔐 Learning security research and digital protection.
-- 🚀 Building projects and experimenting with technology.
-
-💻 TECH STACK
+![Header](https://capsule-render.vercel.app/api?type=venom&height=230&color=0:000000,50:002200,100:000000&text=SK%20UNKNOWN%20HACKER&fontColor=00FF41&fontSize=42&animation=fadeIn&stroke=00FF41)
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,bash,linux,windows,git,github,vscode,html,css,js,mysql&theme=dark" />
-</p>⚡ MY WORK
 
-[01] Cyber Security Research
-[02] Ethical Hacking Projects
-[03] Custom Tools Development
-[04] Python & Bash Scripts
-[05] Automation Projects
-[06] Web Technologies
-[07] Linux & Command Line
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=900&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+SYSTEM+INITIALIZED...;%3E+WELCOME+TO+UNKNOWN+WORLD;%3E+CYBER+SECURITY+%7C+TOOLS+%7C+SCRIPTS;%3E+ACCESS+GRANTED_)
 
-🧰 TOOLS & PROJECTS
+</p>
 
-«Building, testing and exploring technology.»
+<p align="center">
 
-- 🔹 Python Utilities
-- 🔹 Automation Scripts
-- 🔹 Linux Tools
-- 🔹 Web Security Projects
-- 🔹 Custom Developer Tools
+![Profile Views](https://komarev.com/ghpvc/?username=SkUnknownHacker&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS)
 
-📊 GITHUB STATISTICS
+![GitHub Followers](https://img.shields.io/github/followers/SkUnknownHacker?style=for-the-badge&color=00ff41&labelColor=000000)
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=SkUnknownHacker&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000" /><img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SkUnknownHacker&theme=chartreuse-dark&hide_border=true&background=000000" /><img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkUnknownHacker&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" /></div>🐍 CONTRIBUTION SNAKE
+![GitHub Stars](https://img.shields.io/github/stars/SkUnknownHacker?style=for-the-badge&color=00ff41&labelColor=000000)
 
-<div align="center"><img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" /></div>---
+</p>
 
-<div align="center">☠️ CONNECT WITH ME
+---
 
-""WEBSITE" (https://img.shields.io/badge/VISIT_WEBSITE-00FF41?style=for-the-badge)" (https://skunknownhackerportfolio.netlify.app)
+## `01 // SYSTEM IDENTITY`
 
-""TELEGRAM" (https://img.shields.io/badge/JOIN_TELEGRAM-0088CC?style=for-the-badge&logo=telegram)" (https://t.me/SkUnknownHacker)
+```text
+╔══════════════════════════════════════╗
+║          UNKNOWN TERMINAL            ║
+╠══════════════════════════════════════╣
+║ USER       : SKUNKNOWNHACKER          ║
+║ ROLE       : TOOLS DEVELOPER          ║
+║ INTEREST   : CYBER SECURITY           ║
+║ FOCUS      : SCRIPTS & AUTOMATION     ║
+║ PLATFORM   : LINUX / WINDOWS          ║
+║ STATUS     : ALWAYS LEARNING          ║
+╚══════════════════════════════════════╝
+```
 
-""INSTAGRAM" (https://img.shields.io/badge/FOLLOW_@ANDYINSPECTOR-E4405F?style=for-the-badge&logo=instagram)" (https://instagram.com/andyinspector)
+> Exploring the digital world through code, creativity, security research and automation.
 
-"THINK DIFFERENT. CODE SMART. STAY UNKNOWN."
+## `02 // ABOUT ME`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003300,100:000000&height=100&section=footer" />"© SK UNKNOWN HACKER | ALL RIGHTS RESERVED"
+- 💻 Cyber Security Enthusiast
+- ☠️ Ethical Hacking & Security Research
+- ⚡ Custom Tools Development
+- 🐍 Python Scripts & Automation
+- 🔐 Web Security & Technology
+- 🖥️ Linux & Terminal Experiments
 
-</div>
+## `03 // TECH ARSENAL`
+
+<p align="center">
+
+![Skills](https://skillicons.dev/icons?i=python,bash,linux,kali,windows,git,github,vscode,html,css,js,mysql&theme=dark)
+
+</p>
+
+## `04 // PROJECT DATABASE`
+
+```bash
+root@unknown:~# ls projects/
+
+01_Custom_Tools
+02_Python_Scripts
+03_Automation
+04_Cyber_Security
+05_Linux_Utilities
+06_Web_Projects
+
+root@unknown:~# echo "SYSTEM READY"
+SYSTEM READY
+```
+
+## `05 // GITHUB STATISTICS`
+
+<p align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SkUnknownHacker&show_icons=true&theme=chartreuse-dark&bg_color=000000&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=SkUnknownHacker&theme=chartreuse-dark&background=000000&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SkUnknownHacker&layout=compact&theme=chartreuse-dark&bg_color=000000&hide_border=true)
+
+</p>
+
+## `06 // CONTRIBUTION SNAKE`
+
+![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
+
+## `07 // CONNECT WITH ME`
+
+<p align="center">
+
+[![Portfolio](https://img.shields.io/badge/MY_PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black)](https://skunknownhackerportfolio.netlify.app)
+
+[![Telegram](https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SkUnknownHacker)
+
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/andyinspector)
+
+</p>
+
+---
+
+<p align="center">
+
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=IDENTITY+UNKNOWN...;KEEP+LEARNING.+KEEP+BUILDING.;SEE+YOU+IN+THE+TERMINAL._)
+
+</p>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:003300,100:000000&height=120&section=footer)
+
+<p align="center">
+
+**☠️ THINK DIFFERENT. CODE SMART. STAY UNKNOWN.**
+
+`© SK UNKNOWN HACKER | 2026`
+
+</p>
