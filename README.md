@@ -1,29 +1,27 @@
 
-<!-- =============================== -->
-<!--       SK UNKNOWN HACKER          -->
-<!-- =============================== -->
+<!-- ================================= -->
+<!--       SK UNKNOWN HACKER           -->
+<!-- ================================= -->
 
-![Header](https://capsule-render.vercel.app/api?type=venom&height=230&color=0:000000,50:002200,100:000000&text=SK%20UNKNOWN%20HACKER&fontColor=00FF41&fontSize=42&animation=fadeIn&stroke=00FF41)
+![Header](https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,50:002200,100:000000&text=SK%20UNKNOWN%20HACKER&fontColor=00FF41&fontSize=42&animation=fadeIn&stroke=00FF41)
 
 <p align="center">
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=900&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+SYSTEM+INITIALIZED...;%3E+WELCOME+TO+UNKNOWN+WORLD;%3E+CYBER+SECURITY+%7C+TOOLS+%7C+SCRIPTS;%3E+ACCESS+GRANTED_)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=900&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+SYSTEM+INITIALIZED...;%3E+WELCOME+TO+UNKNOWN+WORLD;%3E+CYBER+SECURITY+%7C+TOOLS+%7C+SCRIPTS;%3E+ACCESS+GRANTED_" />
 
 </p>
 
 <p align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=SkUnknownHacker&color=00ff41&style=for-the-badge&label=PROFILE+VIEWS)
-
-![GitHub Followers](https://img.shields.io/github/followers/SkUnknownHacker?style=for-the-badge&color=00ff41&labelColor=000000)
-
-![GitHub Stars](https://img.shields.io/github/stars/SkUnknownHacker?style=for-the-badge&color=00ff41&labelColor=000000)
+![SYSTEM](https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=000000)
+![IDENTITY](https://img.shields.io/badge/IDENTITY-UNKNOWN-00FF41?style=for-the-badge&labelColor=000000)
+![STATUS](https://img.shields.io/badge/STATUS-LEARNING-00FF41?style=for-the-badge&labelColor=000000)
 
 </p>
 
 ---
 
-## `01 // SYSTEM IDENTITY`
+## ☠️ 01 // SYSTEM IDENTITY
 
 ```text
 ╔══════════════════════════════════════╗
@@ -40,24 +38,25 @@
 
 > Exploring the digital world through code, creativity, security research and automation.
 
-## `02 // ABOUT ME`
+## ⚡ 02 // ABOUT ME
 
 - 💻 Cyber Security Enthusiast
 - ☠️ Ethical Hacking & Security Research
 - ⚡ Custom Tools Development
 - 🐍 Python Scripts & Automation
-- 🔐 Web Security & Technology
+- 🔐 Web Security Research
 - 🖥️ Linux & Terminal Experiments
+- 🚀 Building New Projects
 
-## `03 // TECH ARSENAL`
+## 💻 03 // TECH ARSENAL
 
 <p align="center">
 
-![Skills](https://skillicons.dev/icons?i=python,bash,linux,kali,windows,git,github,vscode,html,css,js,mysql&theme=dark)
+<img src="https://skillicons.dev/icons?i=python,bash,linux,kali,windows,git,github,vscode,html,css,js,mysql&theme=dark" />
 
 </p>
 
-## `04 // PROJECT DATABASE`
+## 🧰 04 // PROJECT DATABASE
 
 ```bash
 root@unknown:~# ls projects/
@@ -70,34 +69,57 @@ root@unknown:~# ls projects/
 06_Web_Projects
 
 root@unknown:~# echo "SYSTEM READY"
+
 SYSTEM READY
 ```
 
-## `05 // GITHUB STATISTICS`
+## 📊 05 // GITHUB CONTROL PANEL
 
 <p align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SkUnknownHacker&show_icons=true&theme=chartreuse-dark&bg_color=000000&hide_border=true)
+![Followers](https://img.shields.io/github/followers/SkUnknownHacker?label=FOLLOWERS&style=for-the-badge&color=00FF41&labelColor=000000)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SkUnknownHacker&theme=chartreuse-dark&background=000000&hide_border=true)
+![Stars](https://img.shields.io/github/stars/SkUnknownHacker?label=TOTAL%20STARS&style=for-the-badge&color=00FF41&labelColor=000000)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SkUnknownHacker&layout=compact&theme=chartreuse-dark&bg_color=000000&hide_border=true)
+![Repositories](https://img.shields.io/badge/PROJECTS-EXPLORE-00FF41?style=for-the-badge&labelColor=000000)
 
 </p>
 
-## `06 // CONTRIBUTION SNAKE`
+**Explore my GitHub activity:**
 
-![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
+- [My Repositories](https://github.com/SkUnknownHacker?tab=repositories)
+- [My Contributions](https://github.com/SkUnknownHacker?tab=overview)
+- [My GitHub Profile](https://github.com/SkUnknownHacker)
 
-## `07 // CONNECT WITH ME`
+## 🐍 06 // CONTRIBUTION MATRIX
 
 <p align="center">
 
-[![Portfolio](https://img.shields.io/badge/MY_PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black)](https://skunknownhackerportfolio.netlify.app)
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
 
-[![Telegram](https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/SkUnknownHacker)
+</p>
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/andyinspector)
+## 🌐 07 // ESTABLISH CONNECTION
+
+<p align="center">
+
+<a href="https://skunknownhackerportfolio.netlify.app">
+
+<img src="https://img.shields.io/badge/MY_PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black" />
+
+</a>
+
+<a href="https://t.me/SkUnknownHacker">
+
+<img src="https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white" />
+
+</a>
+
+<a href="https://instagram.com/andyinspector">
+
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+
+</a>
 
 </p>
 
@@ -105,13 +127,13 @@ SYSTEM READY
 
 <p align="center">
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=IDENTITY+UNKNOWN...;KEEP+LEARNING.+KEEP+BUILDING.;SEE+YOU+IN+THE+TERMINAL._)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=550&lines=IDENTITY+UNKNOWN...;KEEP+LEARNING.+KEEP+BUILDING.;SEE+YOU+IN+THE+TERMINAL._" />
 
 </p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:003300,100:000000&height=120&section=footer)
-
 <p align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:003300,100:000000&height=120&section=footer)
 
 **☠️ THINK DIFFERENT. CODE SMART. STAY UNKNOWN.**
 
